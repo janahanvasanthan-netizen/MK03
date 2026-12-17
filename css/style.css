@@ -1,0 +1,113 @@
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #0a0a0a;
+    color: #f5f5f5;
+    padding: 20px;
+}
+
+/* HEADER */
+#header {
+    background: linear-gradient(135deg, #000000, #292929);
+    color: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 1px solid #444;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.08);
+}
+
+/* CARD BOX */
+.card-box {
+    background: #171717;
+    border: 1px solid #333;
+    border-left: 5px solid #888;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* HIGHLIGHT */
+.highlight {
+    color: #d4d4d4;
+    font-weight: bold;
+}
+
+/* NAVIGATION MENU */
+.nav-menu ul {
+    list-style-type: none;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-menu ul li a {
+    text-decoration: none;
+    color: white;
+    background-color: #222;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-menu ul li a:hover {
+    background-color: #555;
+    color: white;
+}
+
+/* HEADINGS */
+h2 {
+    color: #e5e5e5;
+    margin-bottom: 12px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 12px;
+    text-align: left;
+}
+
+/* TABLE HEADER */
+th {
+    background-color: #292929;
+    color: white;
+}
+
+/* ALTERNATING ROW COLOURS */
+tr:nth-child(even) {
+    background-color: #252525;
+}
+
+tr:nth-child(odd) {
+    background-color: #111111;
+}
+
+/* TABLE HOVER */
+tr:hover {
+    background-color: #383838;
+}
+
+/* PARAGRAPH */
+p {
+    color: #cccccc;
+}
